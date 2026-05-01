@@ -13,26 +13,16 @@
   </a>
 </p>
 
-<img src="none" alt="Banner" width="100%" />
 
 ## 📌 About Me
 - I'm a Computer Science Undergraduate with a strong interest in building real-world solutions using full-stack development and AI assistance. I've worked on projects ranging from AI-based healthcare systems to emotion-aware learning platforms and personal finance tools, focusing on solving problems through Tech.
 - Alongside technical work, I take initiative in organizing and contributing to tech events and hackathons, while developing strong collaboration and communication skills.
-
+- I have won 4+ hackathons till now, participated in 10+ overall. 
 
 ## 🧠 My Focus Areas
 - Strengthening Data Structures and Algorithms for Problem Solving
 - Learning and applying Data Science and Machine Learning Concepts
 - Building AI-powered and scalable full-stack applications
-
-
-## 📊 GitHub Stats & Trophies
-<p align="center">
-  <a href="https://github.com/SakshamS01">
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=SakshamS01&cache_seconds=7200&layout=compact&theme=highcontrast&border_radius=10" alt="SakshamS01's GitHub Stats" />
-  </a>
-  <img src="https://streak-stats.demolab.com/?user=SakshamS01&theme=highcontrast&hide_border=true&cache_seconds=86400" alt="SakshamS01's GitHub Streak" width="49%" />
-</p>
 
 
 ## 🛠️ Languages & Tools
@@ -86,13 +76,20 @@
   </a>
 </p>
 
+## 📊 GitHub Stats & Trophies
+<p align="center">
+  <a href="https://github.com/SakshamS01">
+    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=SakshamS01&cache_seconds=7200&layout=compact&theme=highcontrast&border_radius=10" alt="SakshamS01's GitHub Stats" />
+  </a>
+  <img src="https://streak-stats.demolab.com/?user=SakshamS01&theme=highcontrast&hide_border=true&cache_seconds=86400" alt="SakshamS01's GitHub Streak" width="49%" />
+</p>
+
 ## 🔗 Connect with Me
 <p align="center">
   <a href="https://linkedin.com/in/saksham-shuklaaa"><img align="center" src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white&color=00FFFF" alt="Hi! I am Saksham Shukla's LinkedIn"/></a>
-  <a href="mailto:sakshamshukla0104@gmail.com"><img align="center" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white&color=00FFFF" alt="Hi! I am Saksham Shukla's Email"/></a>
+  <a href="mailto:sakshamshukla0104@gmail.com"><img align="center" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white&color=FF0000" alt="Hi! I am Saksham Shukla's Email"/></a>
 </p>
 
-<p align="center"><a href="https://www.buymeacoffee.com/chamidudili" target="_blank"><img src="https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png" alt="Buy Me A Coffee" style="height: 41px !important;width: 174px !important;box-shadow: 0px 3px 2px 0px rgba(190, 190, 190, 0.5) !important;-webkit-box-shadow: 0px 3px 2px 0px rgba(190, 190, 190, 0.5) !important;" ></a></p>
 
 <div align="center">
   <img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" alt="Bottom Line" width="100%" />
