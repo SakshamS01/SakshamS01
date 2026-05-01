@@ -1,4 +1,7 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=gradient&customColorList=6,11,20,29&text=Hi!%20I%20am%20Saksham%20Shukla&fontSize=48&fontColor=fff&animation=twinkling&fontAlignY=35&desc=Full%20Stack%20Developer%20%7C%20AI%20%26%20Data%20Enthusiast&descSize=18&descAlignY=55&textBg=false"/>
+
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=gradient&customColorList=6,11,20,29&text=Hi!%20I%20am%20Saksham%20Shukla&fontSize=48&fontColor=fff&animation=twinkling&fontAlignY=35&desc=Full%20Stack%20Developer%20%7C%20AI%20And%20Data%20Science%20Enthusiast&descSize=18&descAlignY=55&textBg=false"/>
+
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=4000&pause=1000&color=00FF41&center=true&vCenter=true&width=650&lines=%22Build%20things%20that%20matter%2C%20and%20the%20world%20will%20notice.%22" alt="Typing introduction" />
