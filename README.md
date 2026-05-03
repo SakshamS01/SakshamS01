@@ -22,7 +22,7 @@
 ## 🧠 My Focus Areas
 - Strengthening Data Structures and Algorithms for Problem Solving
 - Learning and applying Data Science and Machine Learning Concepts
-- Building AI-powered and scalable full-stack applications
+- Building AI-powered and scalable full-stack application
 
 
 ## 🛠️ Languages & Tools
